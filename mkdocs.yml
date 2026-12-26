@@ -55,8 +55,8 @@ plugins:
 nav:
     - Tere, Juhan!: index.md
     - JUKU elutsükkel: ajajoon.md
-    - MAME käivitamine: mame-käivitamine.md
-    - Süsteemi kasutamine: juku-käsud.md
+    - Süsteemi käivitamine: mame-käivitamine.md
+    - Kasutamise juhend: juku-käsud.md
     - Videote salvestamine: videod.md
     - Dokumentatsioon: dokumentatsioon.md
     - Ketaste lugemine: kettad.md

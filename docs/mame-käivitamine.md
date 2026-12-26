@@ -1,6 +1,18 @@
-# JUKU käivitamine MAME emulaatoris
+# JUKU käivitamine emulaatoris
 
-Alates [MAME versioonist 0.272](https://github.com/mamedev/mame/releases/tag/mame0272) on JUKU töökorras unarvara auväärses nimekirjas[^1] ning saad Eesti legendaarse kooliarvuti suurema jukerdamiseta oma töölaual käima lasta (veebiversioon proovimiseks [siin](https://infoaed.ee/juku/)). Selleks tuleb:
+## JUKU-EMU etalonemulaator
+
+Kõige mugavam on JUKUt proovida [veebis](https://infoaed.ee/juku/). Alates 2026 aasta novembrist on kõige lihtsam võimalus JUKU käivitamiseks oma valikuga tarkvarast Vahur Sinijärve loodud JUKU-EMU. Emulaatori saab alla laadida ja tavapärasel viisil paigaldada Windowsile, MacOSile ja Linuxile:
+
+* https://github.com/sinijarv-juku/juku-emu#installation
+
+JUKU kettaid emulaatoris käivitamiseks saab [elektroonikamuuseumi failihoidlast](https://elektroonikamuuseum.ee/failid/juku/tarkvara/), ketastel oleva tarkara kirjeldused [leiab meie tarkvarakataloogist](https://j3k.infoaed.ee/tarkvara-kataloog/), vt ka selgitusi [allpool](#tarkvara-kaivitamine).
+
+Spetsiaalslt JUKU emuleerimiseks mõeldud JUKU-EMU emuleerib standardset kooliarvutit kõige täpsemini, kuid universaalemulaator MAME sisaldab lisavõimalusi nagu [eksperimentaalne kassetiseadme tugi](https://github.com/tarmooja/mame/tree/juku-casette) ja on osa vanade arvutite emuleeerimise laiemast ökosüsteemist.
+
+## MAME universaalemulaator
+
+Alates [MAME versioonist 0.272](https://github.com/mamedev/mame/releases/tag/mame0272) on JUKU töökorras unarvara auväärses nimekirjas ning saad Eesti legendaarse kooliarvuti suurema jukerdamiseta oma töölaual käima lasta (veebiversioon proovimiseks [siin](https://infoaed.ee/juku/)). Selleks tuleb:
 
 1. Laadida alla [MAME emulaatori töölauaversioon](https://www.mamedev.org/release.html)
 2. Paigutada [JUKU püsivara ZIP](https://github.com/infoaed/juku3000/raw/refs/heads/master/roms/juku.zip) allalaaditud MAME `roms` kataloogi
@@ -34,5 +46,3 @@ Aktiivset ketast saad EKDOSis vahetada viiba järele kettatähise ja kooloni kir
 * Kui soovid luua ise JUKU kettatõmmiseid, siis selleks on siin [tehniline juhend](kettad.md)!
 
 Kui soovid katsetada JUKUl programmeerimist, võid lapata läbi [slaidid JUKU tarkvara ökosüsteemist](https://p6drad-teel.net/~p6der/juku-hingeelu_2024_videota.pdf) ning seejärel proovida kompilaatorite-linkurite koondketast [`TERE.JUK`](https://github.com/infoaed/juku3000/raw/refs/heads/master/src/juhan/tere.juk).
-
-[^1]: _Kes minevikku ei mäleta, elab tulevikuta!_ -- Juhan Liiv
