@@ -1,6 +1,6 @@
 # JUKU arvuti käivitamine emulaatoris
 
-Kõige lihtsam on JUKUt proovida [veebis](https://infoaed.ee/juku/), aga on olemas ka kaks tänapäevast ja laiemate võimalustega töölauaemulaatorit, millega saab JUKU enda soovitud tarkvaraga käima lasta ning teha süsteemi oma äranägemise järgi muudatusi.
+Kõige lihtsam on JUKUt proovida [veebis](https://infoaed.ee/juku/), aga on olemas ka kaks tänapäevast laiemate võimalustega töölauaemulaatorit, millega saab JUKU enda soovitud tarkvaraga käima lasta ning teha süsteemi oma äranägemise järgi muudatusi.
 
 ## JUKU-EMU etalonemulaator
 
@@ -14,7 +14,7 @@ JUKU-EMU emuleerib standardset kooliarvutit kõige täpsemini, kuid universaalem
 
 ## MAME universaalemulaator
 
-Alates [MAME versioonist 0.272](https://github.com/mamedev/mame/releases/tag/mame0272) on JUKU töökorras unarvara auväärses nimekirjas ning saad Eesti legendaarse kooliarvuti suurema jukerdamiseta oma töölaual käima lasta (veebiversioon proovimiseks [siin](https://infoaed.ee/juku/)). Selleks tuleb:
+Alates [MAME versioonist 0.272](https://github.com/mamedev/mame/releases/tag/mame0272) on JUKU töökorras unarvara auväärses nimekirjas ning saad Eesti legendaarse kooliarvuti järgnevaid samme läbides oma töölaual käima lasta. Selleks tuleb:
 
 1. Laadida alla [MAME emulaatori töölauaversioon](https://www.mamedev.org/release.html)
 2. Paigutada [JUKU püsivara ZIP](https://github.com/infoaed/juku3000/raw/refs/heads/master/roms/juku.zip) allalaaditud MAME `roms` kataloogi
@@ -24,7 +24,7 @@ Alates [MAME versioonist 0.272](https://github.com/mamedev/mame/releases/tag/mam
 
 ## Esimesed sammud
 
-Kuvarile ilmub püsimonitori teade `RomBios`, monitori versiooninumber ja viip `∗`, mille järel kutsuvalt vilgub sisestuskursor:
+Süsteemi käivitamise järel ilmub kuvarile püsimonitori teade `RomBios`, monitori versiooninumber ja viip `∗`, mille järel kutsuvalt vilgub sisestuskursor:
 
 [![EKDOS 2.30 alglaadimine püsimonitorist Rombios 3.43m juhtklahvidega «T», «D», «D»](/images/jukubuut.gif)](https://commons.wikimedia.org/wiki/File:Juku_E5101_booting_up_EKDOS_2.30,_displaying_readme_file_on_screen.webm)
 
