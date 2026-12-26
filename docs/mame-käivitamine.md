@@ -1,14 +1,16 @@
-# JUKU käivitamine emulaatoris
+# JUKU arvuti käivitamine emulaatoris
+
+Kõige lihtsam on JUKUt proovida [veebis](https://infoaed.ee/juku/), aga on olemas ka kaks tänapäevast ja laiemate võimalustega töölauaemulaatorit, millega saab JUKU enda soovitud tarkvaraga käima lasta ning teha süsteemi oma äranägemise järgi muudatusi.
 
 ## JUKU-EMU etalonemulaator
 
-Kõige mugavam on JUKUt proovida [veebis](https://infoaed.ee/juku/). Alates 2026 aasta novembrist on kõige lihtsam võimalus JUKU käivitamiseks oma valikuga tarkvarast Vahur Sinijärve loodud JUKU-EMU. Emulaatori saab alla laadida ja tavapärasel viisil paigaldada Windowsile, MacOSile ja Linuxile:
+Alates 2026 aasta novembrist on olemas Vahur Sinijärve poolt spetsiaalslt JUKU emuleerimiseks mõeldud JUKU-EMU. Emulaatori saab alla laadida ja tavapärasel viisil paigaldada Windowsile, MacOSile ja Linuxile:
 
 * https://github.com/sinijarv-juku/juku-emu#installation
 
-JUKU kettaid emulaatoris käivitamiseks saab [elektroonikamuuseumi failihoidlast](https://elektroonikamuuseum.ee/failid/juku/tarkvara/), ketastel oleva tarkara kirjeldused [leiab meie tarkvarakataloogist](https://j3k.infoaed.ee/tarkvara-kataloog/), vt ka selgitusi [allpool](#tarkvara-kaivitamine).
+JUKU kettaid emulaatoris käivitamiseks saab [elektroonikamuuseumi failihoidlast](https://elektroonikamuuseum.ee/failid/juku/tarkvara/), vt täpsemaid juhised opsüsteemi käitamiseks [allpool](#esimesed-sammud).
 
-Spetsiaalslt JUKU emuleerimiseks mõeldud JUKU-EMU emuleerib standardset kooliarvutit kõige täpsemini, kuid universaalemulaator MAME sisaldab lisavõimalusi nagu [eksperimentaalne kassetiseadme tugi](https://github.com/tarmooja/mame/tree/juku-casette) ja on osa vanade arvutite emuleeerimise laiemast ökosüsteemist.
+JUKU-EMU emuleerib standardset kooliarvutit kõige täpsemini, kuid universaalemulaator MAME sisaldab lisavõimalusi nagu [eksperimentaalne kassetiseadme tugi](https://github.com/tarmooja/mame/tree/juku-casette) ja on osa vanade arvutite emuleeerimise laiemast ökosüsteemist.
 
 ## MAME universaalemulaator
 
@@ -20,13 +22,15 @@ Alates [MAME versioonist 0.272](https://github.com/mamedev/mame/releases/tag/mam
 4. Kinnitada, et JUKU käivitatakse vaikimisi püsivaraga RomBios 3.43m
 5. Süsteemi omaduste kuvamise järel lastakse uunikumile vool sisse
 
+## Esimesed sammud
+
 Kuvarile ilmub püsimonitori teade `RomBios`, monitori versiooninumber ja viip `∗`, mille järel kutsuvalt vilgub sisestuskursor:
 
 [![EKDOS 2.30 alglaadimine püsimonitorist Rombios 3.43m juhtklahvidega «T», «D», «D»](/images/jukubuut.gif)](https://commons.wikimedia.org/wiki/File:Juku_E5101_booting_up_EKDOS_2.30,_displaying_readme_file_on_screen.webm)
 
 JUKU E5104 opsüsteemi EKDOS alglaadimiseks tuleb vajutada `T`, `D`, `D`, täpsemad opsüsteemi juhised [leiad siit](juku-k%C3%A4sud.md).
 
-## Tarkvara käivitamine
+## Tarkvara allalaadimine
 
 Ent mis kasu on opsüsteemist tarkvarata? JUKU [3](https://elektroonikamuuseum.ee/juku_arvuti_tarkvara.html)+[1](ekdos230.md) süsteemiketast koos tarkvaraga on MAME tarkvaranimekirjast leitavad alates versioonist 0.274, ajaloolisi flopisid leiab Elektroonikamuuseumi [JUKU failivaramust](https://elektroonikamuuseum.ee/failid/juku/tarkvara/), enamik tarkvarast on kirjeldatud [kataloogis](tarkvara-kataloog.md).
 
