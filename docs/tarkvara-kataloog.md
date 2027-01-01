@@ -342,19 +342,19 @@ sellega parallelselt valminud arenduskeskkonna abil. Kasseti flopiversiooni
 kasutab anno 2027 seisuga veebiemulaator https://infoaed.ee/juku/, kasseti saab
 alla laadida https://elektroonikamuuseum.ee/failid/juku/tarkvara/J3KGAME3.ZIP.
 
-SIZE: `3,1M` (`3188002`) / SHA1: `eeefa9867343a407791774b2b11e366dfe9bc9ae`
+SIZE: `3,1M` (`3187445`) / SHA1: `32d9dccbb1b68cbf60e2b19d7bde5350c26607d4`
 
-``INDY    .COM    28K``    Indy Looking for Jewels\* (I.Käär '91)  
+``INDY    .COM    27K``    Indy Looking for Jewels\* (I.Käär '91)  
 ``INDY    .DAT    12K``      
-``INDY    .TXT   2,0K``      
-``INVADER1.COM   6,0K``    Külalised kosmosest (Nishikado '78)  
-``INVADERS.COM    10K``    Veel kosmosekülalisi (Matsuoka '80)  
-``JUNGLE  .COM    42K``    Boogie Woogie Jungle (Ample '83)  
-``KAEVUR  .COM    30K``    Päästetööd Ida-Virumaal (Vakstu '26)  
+``INDY    .TXT   1,7K``    INDY saatesõna (I.Käär/R.Mägi '22)  
+``INVADER1.COM   5,0K``    Külalised kosmosest (Nishikado '78)  
+``INVADERS.COM   8,9K``    Veel kosmosekülalisi (Matsuoka '80)  
+``JUNGLE  .COM    41K``    Boogie Woogie Jungle (Ample '83)  
+``KAEVUR  .COM    29K``    Päästetööd Ida-Virumaal (Vakstu '26)  
 ``PACMAN  .COM    18K``    Kollid labürindis (Namcot '84)  
-``READ    .ME    2,1K``    J3K mängude kasseti '26 lühitutvustus  
-``ZOO     .COM    26K``    Lode Runner loomaaias\* (Vakstu '91)  
-``ZOO     .TXT   2,0K``      
+``READ    .ME    1,3K``    J3K mängude kasseti '26 lühitutvustus  
+``ZOO     .COM    25K``    Lode Runner loomaaias\* (Vakstu '91)  
+``ZOO     .TXT    426``    ZOO saatesõna (ed J3K/EMU '24)  
 
 ## J3KUTIL4
 

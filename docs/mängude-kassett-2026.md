@@ -21,7 +21,7 @@ ja uue originaalmängu eelväljalaske.
 ``JUNGLE  .COM`` - Boogie Woogie Jungle (Ample '83)  
 ``KAEVUR  .COM`` - Päästetööd Ida-Virumaal (Vakstu '26)  
 ``PACMAN  .COM`` - Kollid labürindis (Namcot '84)  
-``READ    .ME ­`` - J3K mängude kasseti '26 lühitutvustus  
+``READ    .ME ­`` - Tekst, mida praegu loed  
 ``ZOO     .COM`` - Lode Runner loomaaias\* (Vakstu '91)  
 
 `*` - tänapäevased juhtklahvid jt parandused  
