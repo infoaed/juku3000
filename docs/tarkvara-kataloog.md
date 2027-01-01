@@ -329,6 +329,33 @@ SIZE: `800K` (`819200`) / SHA1: `2e5703cf190f8e564bb1be844d5963711148e242`
 ``WARP    .COM    38K``    Warp & Warp (Namco '84/'24)  
 ``XONIX   .COM   3,8K``    "Xonix"\* (=Qix, E.Jürviste/EKTA '87)  
 
+## J3KGAME3
+
+Juku 3000 mängude kassett 2026 tähistab esimse säilinud JUKU helikasseti kujul
+andmekandja HEIKITAPE lahtimuukimist, lindiopsüsteemi LOS sisaldava ketta
+CASTOOLS väljakaevamist ning algse kassetilugejaga E5101 mudeli emuleerimist
+MAME peal. Mängude kassetil on klassikute INDY ja ZOO korrigeeritud versioonid,
+kus on paralleelsed ajaloolised/mugandatud juhtklahvid ja korrektsed levelid,
+lisaks porditud mängudele on kassetil ka originaalmängu KAEVUR eelväljalase,
+mis on loodud Vakstu laborite kogemuse põhjal uue etalonemulaatori JUKU-EMU ja
+sellega parallelselt valminud arenduskeskkonna abil. Kasseti flopiversiooni
+kasutab anno 2027 seisuga veebiemulaator https://infoaed.ee/juku/, kasseti saab
+alla laadida https://elektroonikamuuseum.ee/failid/juku/tarkvara/J3KGAME3.ZIP.
+
+SIZE: `3,1M` (`3188002`) / SHA1: `eeefa9867343a407791774b2b11e366dfe9bc9ae`
+
+``INDY    .COM    28K``    Indy Looking for Jewels\* (I.Käär '91)  
+``INDY    .DAT    12K``      
+``INDY    .TXT   2,0K``      
+``INVADER1.COM   6,0K``    Külalised kosmosest (Nishikado '78)  
+``INVADERS.COM    10K``    Veel kosmosekülalisi (Matsuoka '80)  
+``JUNGLE  .COM    42K``    Boogie Woogie Jungle (Ample '83)  
+``KAEVUR  .COM    30K``    Päästetööd Ida-Virumaal (Vakstu '26)  
+``PACMAN  .COM    18K``    Kollid labürindis (Namcot '84)  
+``READ    .ME    2,1K``    J3K mängude kasseti '26 lühitutvustus  
+``ZOO     .COM    26K``    Lode Runner loomaaias\* (Vakstu '91)  
+``ZOO     .TXT   2,0K``      
+
 ## J3KUTIL4
 
 Juku 3000 rekonstrueeritud EKTA JUKU PC UTILITIES DISK #4 detsembrist 1989.

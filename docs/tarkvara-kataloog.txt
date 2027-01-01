@@ -329,6 +329,33 @@ f121f6f06f0559e8dec89862661830d0fce9dbb1  TKUK    .COM    2,0K  Tähtede kukkumi
 ea419795cc320badf39c6414bb9c8a56ebf87b43  WARP    .COM     38K  Warp & Warp (Namco '84/'24)
 f0da50a0de0c005bdb1d949841ae8f116836286d  XONIX   .COM    3,8K  "Xonix"* (=Qix, E.Jürviste/EKTA '87)
 
+## J3KGAME3
+
+Juku 3000 mängude kassett 2026 tähistab esimse säilinud JUKU helikasseti kujul
+andmekandja HEIKITAPE lahtimuukimist, lindiopsüsteemi LOS sisaldava ketta
+CASTOOLS väljakaevamist ning algse kassetilugejaga E5101 mudeli emuleerimist
+MAME peal. Mängude kassetil on klassikute INDY ja ZOO korrigeeritud versioonid,
+kus on paralleelsed ajaloolised/mugandatud juhtklahvid ja korrektsed levelid,
+lisaks porditud mängudele on kassetil ka originaalmängu KAEVUR eelväljalase,
+mis on loodud Vakstu laborite kogemuse põhjal uue etalonemulaatori JUKU-EMU ja
+sellega parallelselt valminud arenduskeskkonna abil. Kasseti flopiversiooni
+kasutab anno 2027 seisuga veebiemulaator https://infoaed.ee/juku/, kasseti saab
+alla laadida https://elektroonikamuuseum.ee/failid/juku/tarkvara/J3KGAME3.ZIP.
+
+SIZE: 3,1M (3188002) / SHA1: eeefa9867343a407791774b2b11e366dfe9bc9ae
+
+048b3025b248c1ad47f550cb50807296491157f0  INDY    .COM     28K  Indy Looking for Jewels* (I.Käär '91)
+d770428fd4c352e5f5631fda672c8bd5167fd1ee  INDY    .DAT     12K  
+b072d8a0dfe46bb6ae87939335665f61dacca443  INDY    .TXT    2,0K  
+08808ea9314813f6c277e99711f3bc672897d82e  INVADER1.COM    6,0K  Külalised kosmosest (Nishikado '78)
+651a214e01f59d421ec54fa044ddea7310420b0d  INVADERS.COM     10K  Veel kosmosekülalisi (Matsuoka '80)
+ff10d186d85fdf60a6fa43ed114121b1860b1998  JUNGLE  .COM     42K  Boogie Woogie Jungle (Ample '83)
+06f0a3b28075188ab6862fb77f21eeea0fbedf4c  KAEVUR  .COM     30K  Päästetööd Ida-Virumaal (Vakstu '26)
+8287de26c5713931e6144addbc1b15e44e5c3634  PACMAN  .COM     18K  Kollid labürindis (Namcot '84)
+0f6c6d0c998f939438a0f526c3073579bb9625a6  READ    .ME     2,1K  J3K mängude kasseti '26 lühitutvustus
+9cc298758eeba33aaa402995453e83059d70b139  ZOO     .COM     26K  Lode Runner loomaaias* (Vakstu '91)
+5b0cd54e765418c35730e9b739f59fd47a670ab1  ZOO     .TXT    2,0K  
+
 ## J3KUTIL4
 
 Juku 3000 rekonstrueeritud EKTA JUKU PC UTILITIES DISK #4 detsembrist 1989.

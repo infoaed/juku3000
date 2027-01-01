@@ -4,11 +4,11 @@ Kõige lihtsam on JUKUt proovida [veebis](https://infoaed.ee/juku/), aga on olem
 
 ## JUKU-EMU etalonemulaator
 
-Alates 2026 aasta novembrist on olemas Vahur Sinijärve poolt spetsiaalslt JUKU emuleerimiseks mõeldud JUKU-EMU. Emulaatori saab alla laadida ja tavapärasel viisil paigaldada Windowsile, MacOSile ja Linuxile:
+Alates 2026 aasta novembrist on olemas Vahur Sinijärve poolt spetsiaalslt JUKU emuleerimiseks mõeldud JUKU-EMU. Emulaatori saab [alla laadida](https://github.com/sinijarv-juku/juku-emu/releases) ja tavapärasel viisil paigaldada Windowsile, MacOSile ja Linuxile:
 
 * https://github.com/sinijarv-juku/juku-emu#installation
 
-JUKU kettaid emulaatoris käivitamiseks saab [elektroonikamuuseumi failihoidlast](https://elektroonikamuuseum.ee/failid/juku/tarkvara/), vt täpsemaid juhised opsüsteemi käitamiseks [allpool](#esimesed-sammud).
+JUKU kettaid emulaatoris käivitamiseks saad [elektroonikamuuseumi failihoidlast](https://elektroonikamuuseum.ee/failid/juku/tarkvara/), vt täpsemaid juhised opsüsteemi käitamiseks [allpool](#esimesed-sammud).
 
 JUKU-EMU emuleerib standardset kooliarvutit kõige täpsemini, kuid universaalemulaator MAME sisaldab lisavõimalusi nagu [eksperimentaalne kassetiseadme tugi](https://github.com/tarmooja/mame/tree/juku-casette) ja on osa vanade arvutite emuleeerimise laiemast ökosüsteemist.
 
