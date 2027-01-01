@@ -47,5 +47,5 @@ Kasseti saab alla laadida [siit](https://elektroonikamuuseum.ee/failid/juku/tark
 * [Kasseti failide täisnimekiri](tarkvara-kataloog.md#j3kgame3)
 * [Lühijuhend EKDOSis orienteerumiseks](juku-käsud.md)
 * [Emulaatori käivitamine töölaual](mame-käivitamine.md)
-* [Mängude ketas 2025](porditud-mängud-2025.md)
+* [Porditud mängud 2025](porditud-mängud-2025.md)
 * [Mängude ketas 2024](mängude-ketas-2024.md)
