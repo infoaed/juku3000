@@ -13,13 +13,9 @@
 
 MMXXVI läheb ajalukku JUKU E5101 algse
 helikasseti lahtimuukimise ja lindiopsüsteemi tööriistakasti väljakaevamise
-ning taastamisega.
-
-Aastat kokku võtvalt mängude kassetilt
+ning taastamisega. Aastat kokku võtvalt mängude kassetilt
 leiad vigade parandusi, värskeid porte
 ja uue originaalmängu eelväljalaske.
-
-                    ---
 
 ``INDY    .COM`` - Indy Looking for Jewels\* (I.Käär '91)  
 ``INVADER1.COM`` - Külalised kosmosest (Nishikado '78)  
@@ -29,8 +25,6 @@ ja uue originaalmängu eelväljalaske.
 ``PACMAN  .COM`` - Kollid labürindis (Namcot '84)  
 ``READ    .ME ­`` - J3K mängude kasseti '26 lühitutvustus  
 ``ZOO     .COM`` - Lode Runner loomaaias\* (Vakstu '91)  
-
-                    ---
 
 `*` - tänapäevased juhtklahvid jt parandused  
 
