@@ -1,5 +1,4 @@
-
-
+```
 
                           __  _  _  _
             '     /       _/ / )/ )/ )
@@ -8,9 +7,8 @@
          /
       __/  ** MÄNGUDE KASSETT 2026 **
 
-
-                    ---
-
+```  
+                    
 MMXXVI läheb ajalukku JUKU E5101 algse
 helikasseti lahtimuukimise ja lindiopsüsteemi tööriistakasti väljakaevamise
 ning taastamisega. Aastat kokku võtvalt mängude kassetilt
